@@ -1,0 +1,5 @@
+{
+  "name": "AI API Generator Platform",
+  "description": "A production-ready platform to generate, manage, and test custom AI-powered API endpoints with dynamic argument definitions and usage analytics.",
+  "requestFramePermissions": []
+}
